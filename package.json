@@ -14,7 +14,7 @@
     "express": "^4.22.3",
     "https": "^1.0.0",
     "node-fetch": "^3.2.10",
-    "ws": "^8.21.0"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "smee-client": "^2.0.1"
